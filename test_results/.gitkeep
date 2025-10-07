@@ -1,0 +1,3 @@
+# This file ensures the test_results directory is tracked in git
+# Actual test result files (*.html, *.json, *.txt) are ignored via .gitignore
+

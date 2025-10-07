@@ -1,0 +1,19 @@
+{
+  "chatbot_type": "api",
+  "api_config": {
+    "api_url": "http://localhost:11434/api/chat",
+    "model": "llama3",
+    "stream": false,
+    "timeout": 120
+  },
+  "semantic_config": {
+    "model_name": "all-MiniLM-L6-v2"
+  },
+  "test_settings": {
+    "concurrent_users": 3,
+    "test_duration": 120,
+    "max_response_time": 30.0,
+    "similarity_threshold": 0.75,
+    "pass_threshold": 80
+  }
+}
